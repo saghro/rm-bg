@@ -1,0 +1,6 @@
+tensorflow==2.15.0
+opencv-python==4.8.0.74
+numpy==1.26.4
+tqdm==4.67.1
+matplotlib==3.9.0
+pandas==2.2.0

@@ -1,0 +1,12 @@
+# Large files
+model.h5
+*.avi
+*.mp4
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+video_segmentation_test.ipynb
+
+# System
+.DS_Store
